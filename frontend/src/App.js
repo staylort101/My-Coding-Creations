@@ -268,7 +268,7 @@ const App = () => {
                         <SelectValue placeholder="Any Type" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="">Any Type</SelectItem>
+                        <SelectItem value="all">Any Type</SelectItem>
                         <SelectItem value="FULLTIME">Full Time</SelectItem>
                         <SelectItem value="PARTTIME">Part Time</SelectItem>
                         <SelectItem value="CONTRACTOR">Contract</SelectItem>

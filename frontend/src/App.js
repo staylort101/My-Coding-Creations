@@ -57,8 +57,8 @@ const App = () => {
       const response = await axios.post(`${API}/search-jobs`, {
         job_title: searchQuery,
         location: location,
-        experience_level: experienceLevel || null,
-        employment_type: employmentType || null,
+        experience_level: experienceLevel === "all" ? null : experienceLevel || null,
+        employment_type: employmentType === "all" ? null : employmentType || null,
         num_pages: 1
       });
       setJobs(response.data.jobs);

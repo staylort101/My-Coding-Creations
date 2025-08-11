@@ -15,8 +15,8 @@ const API = `${BACKEND_URL}/api`;
 const App = () => {
   const [searchQuery, setSearchQuery] = useState("Program Manager");
   const [location, setLocation] = useState("United States");
-  const [experienceLevel, setExperienceLevel] = useState("");
-  const [employmentType, setEmploymentType] = useState("");
+  const [experienceLevel, setExperienceLevel] = useState("all");
+  const [employmentType, setEmploymentType] = useState("all");
   const [jobs, setJobs] = useState([]);
   const [databaseJobs, setDatabaseJobs] = useState([]);
   const [loading, setLoading] = useState(false);
